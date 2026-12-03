@@ -1,0 +1,44 @@
+{
+  "name": "pulseops-server",
+  "version": "1.0.0",
+  "description": "PulseOps API - incident management and uptime monitoring platform",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/setup-env.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed.js",
+    "seed:reset": "node scripts/seed.js --reset",
+    "simulate": "node scripts/simulate-outage.js",
+    "export": "node scripts/export-incidents.js",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "src"
+    ],
+    "ignore": [
+      "logs/*",
+      "reports/*"
+    ]
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

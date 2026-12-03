@@ -1,0 +1,22 @@
+{
+  "name": "pulseops",
+  "version": "1.0.0",
+  "description": "PulseOps - incident management and uptime monitoring platform (Web Development 3 capstone)",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -k -n demo,api,web -c magenta,cyan,green \"npm --prefix demo-service start\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed:reset",
+    "simulate": "npm --prefix server run simulate --",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "start:prod": "NODE_ENV=production npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

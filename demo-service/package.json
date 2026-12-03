@@ -1,0 +1,13 @@
+{
+  "name": "pulseops-demo-service",
+  "version": "1.0.0",
+  "description": "A fake PixelGram/PayFlow backend that PulseOps monitors, built with only Node core modules",
+  "private": true,
+  "scripts": {
+    "start": "node supervisor.js",
+    "service": "node service.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
