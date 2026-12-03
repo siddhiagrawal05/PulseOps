@@ -14,6 +14,12 @@
 ![JWT](https://img.shields.io/badge/Auth-JWT%20%2B%202FA-7c5cff)
 ![Tests](https://img.shields.io/badge/tests-52%20passing-22c55e)
 
+### 🌐 [Live demo](https://pulseops-0ro7.onrender.com) · 🟢 [Public status page](https://pulseops-0ro7.onrender.com/status)
+
+Sign in with the one-click role buttons, or as `admin@pulseops.dev` / `Pulse@123`. Then open **Chaos Lab** and crash a service.
+
+<sub>Hosted on Render's free plan: if nobody has visited for 15 minutes, the first load takes about 50 seconds while the server wakes up.</sub>
+
 </div>
 
 ---
